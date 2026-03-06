@@ -1,0 +1,44 @@
+body{
+  background: #3d1010aa;
+}
+.contenedor-tarjetas{
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.avatar{
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow:hidden;
+  margin: 0 auto;/*Esto lo creamos para crear el circulo del avatar*/
+}
+/*Controlamos el tamaño del avatar la img*/
+.avatar img{
+  width: 100%;
+  height: 120%;
+  object-fit:cover;/*Para que la imagen cubra el circulo sin deformarse*/
+}
+
+.tarjeta{
+  width: 250px;
+  margin: 20px auto;
+  border-radius: 12px;
+  background: rgb(112, 58, 58);
+  box-shadow: 3px 5px 15px rgb(119, 22, 22);
+}
+
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+.tarjeta:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
